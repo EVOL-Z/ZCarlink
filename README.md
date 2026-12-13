@@ -1,3 +1,4 @@
+<img width="1280" height="1280" alt="47c55498f0fa2b97200c0d5c8e7a8944" src="https://github.com/user-attachments/assets/45dd2ae0-a0eb-4813-9a7e-0709a83fc963" />
 # ZCarlink+ — WinCE 6.0 独立驾驶舱 & 纯 USB/多协议车机互联系统
 
 **Author**: `EVOLZ` | **License**: [MIT](LICENSE)  
@@ -114,6 +115,7 @@ cd android_bridge
 <summary>点击展开微信 / 支付宝赞赏码</summary>
 
 <p align="center">
-  <img src="docs/donate.jpg" alt="微信/支付宝赞赏码" width="420" />
+  <img src="https://github.com/user-attachments/assets/87f0ac19-c568-483b-b518-f71d31b5a3a0" alt="微信/支付宝赞赏码" width="1280" height="1280" />
 </p>
+
 
