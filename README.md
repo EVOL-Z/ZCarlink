@@ -1,5 +1,4 @@
-<img width="1280" height="1280" alt="47c55498f0fa2b97200c0d5c8e7a8944" src="https://github.com/user-attachments/assets/45dd2ae0-a0eb-4813-9a7e-0709a83fc963" />
-# ZCarlink+ — WinCE 6.0 独立驾驶舱 & 纯 USB/多协议车机互联系统
+ ZCarlink+ — WinCE 6.0 独立驾驶舱 & 纯 USB/多协议车机互联系统
 
 **Author**: `EVOLZ` | **License**: [MIT](LICENSE)  
 **Latest Versions**: WinCE 车机端 `v2.19.2` · 开源 USB ADB 驱动 `v1.0.2` · Android 手机端 `v2.20.0`
