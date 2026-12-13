@@ -106,5 +106,14 @@ cd android_bridge
 
 本项目仅供学习、研究与个人车载硬件改造交流使用。**驾驶过程中请严格遵守交通法规，切勿分心操作手机或车机屏幕**；因违规驾驶或自行刷机/改线导致的任何损失由使用者自行承担。
 
-如果觉得对你有帮助，可以给作者赏杯奶茶
-<img width="1280" height="1280" alt="47c55498f0fa2b97200c0d5c8e7a8944" src="https://github.com/user-attachments/assets/73b5e0ff-d98a-4928-b796-2a1335f1b656" />
+## 赞赏支持
+
+如果觉得对你有帮助，可以给作者 EVOLZ 赏杯奶茶 ☕：
+
+<details>
+<summary>点击展开微信 / 支付宝赞赏码</summary>
+
+<p align="center">
+  <img src="docs/donate.jpg" alt="微信/支付宝赞赏码" width="420" />
+</p>
+
