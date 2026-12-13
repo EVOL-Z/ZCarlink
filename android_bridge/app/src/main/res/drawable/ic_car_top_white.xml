@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="48dp"
+    android:viewportWidth="32"
+    android:viewportHeight="48">
+    <!-- 参照 P1/P2 地图中心极简白色俯视车标 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,6 C10.5,3.5 13,2.5 16,2.5 C19,2.5 21.5,3.5 23,6 L25,14 L25,38 C25,42.5 22,45.5 16,45.5 C10,45.5 7,42.5 7,38 L7,14 Z" />
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M10.5,14 L21.5,14 L20.5,21 L11.5,21 Z" />
+    <path
+        android:fillColor="#1E3A5F"
+        android:pathData="M11.5,31 L20.5,31 L21.2,37.5 C19.6,38.8 18,39.3 16,39.3 C14,39.3 12.4,38.8 10.8,37.5 Z" />
+</vector>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 参考小米 CarLink / CarWith 极简多彩流体道路互联缎带造型：
+         左翼暖橙红(手机端) + 顶拱青蓝(高速互联桥) + 右翼翠绿(车机道路)，
+         中间自然留白构成极简向前行驶的道路箭头意象 -->
+
+    <!-- 1. 左侧暖橙-琥珀流线翼 -->
+    <path
+        android:pathData="M31,73 C27.2,71.2 25.8,66.4 27.9,62.6 L45.5,31.2 C48.2,26.4 53.5,25.2 57.6,27.8 L51.8,38.4 L41.2,57.4 C39.6,60.3 41.2,63.8 44.3,64.8 L35.2,73.8 C33.9,74.2 32.3,73.9 31,73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="72"
+                android:endX="56"
+                android:endY="28"
+                android:type="linear">
+                <item android:color="#FF6A00" android:offset="0.0" />
+                <item android:color="#FFB800" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 2. 右侧科技蓝-电光青互联拱翼 -->
+    <path
+        android:pathData="M50.4,28.8 C53.4,25.6 58.6,25.9 61.2,29.6 L80.1,62.6 C82.2,66.4 80.8,71.2 77,73 C73.2,74.9 68.5,73.4 66.5,69.6 L54,46.8 L48.2,36.2 C47.3,33.6 48.2,30.8 50.4,28.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="50"
+                android:startY="27"
+                android:endX="79"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#00C6FF" android:offset="0.0" />
+                <item android:color="#1677FF" android:offset="0.6" />
+                <item android:color="#2563EB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 3. 底部青绿互联弧桥 (串联左右两翼，形成「车+路+互联」闭环) -->
+    <path
+        android:pathData="M34.5,67.5 C40.5,61.8 47.4,59 54,59 C60.6,59 67.5,61.8 73.5,67.5 C76.4,70.2 75.9,74.8 72.6,76.6 C69.9,78.1 66.6,77.3 64.5,75.1 C61.2,71.8 57.7,70.4 54,70.4 C50.3,70.4 46.8,71.8 43.5,75.1 C41.4,77.3 38.1,78.1 35.4,76.6 C32.1,74.8 31.6,70.2 34.5,67.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="33"
+                android:startY="72"
+                android:endX="75"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#22C55E" android:offset="0.0" />
+                <item android:color="#06B6D4" android:offset="0.55" />
+                <item android:color="#2563EB" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

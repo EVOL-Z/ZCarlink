@@ -1,0 +1,30 @@
+# Build outputs & release packages
+wince_client/build/
+dist/
+*.exe
+*.dll
+*.apk
+*.aab
+*.bak
+*.log
+
+# Android / Gradle local environment
+android_bridge/.gradle/
+android_bridge/build/
+android_bridge/app/build/
+android_bridge/local.properties
+android_bridge/.idea/
+*.iml
+
+# Keystores & secrets
+*.jks
+*.keystore
+*.p12
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+*.suo
+*.user
+*.ncb

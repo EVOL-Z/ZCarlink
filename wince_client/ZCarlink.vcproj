@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisualStudioProject
+	ProjectType="Visual C++"
+	Version="9.00"
+	Name="ZCarlink"
+	ProjectGUID="{7B34A219-4C8E-4E91-9A01-CE6000012800}"
+	RootNamespace="ZCarlink"
+	Keyword="Win32Proj"
+	TargetFrameworkVersion="196613"
+	>
+	<Platforms>
+		<Platform Name="STANDARDSDK_600 (ARMV4I)" />
+	</Platforms>
+	<Configurations>
+		<Configuration
+			Name="Release|STANDARDSDK_600 (ARMV4I)"
+			OutputDirectory="$(PlatformName)\$(ConfigurationName)"
+			IntermediateDirectory="$(PlatformName)\$(ConfigurationName)"
+			ConfigurationType="1"
+			CharacterSet="1"
+			>
+			<Tool
+				Name="VCCLCompilerTool"
+				Optimization="1"
+				AdditionalIncludeDirectories="include"
+				PreprocessorDefinitions="NDEBUG;_WIN32_WCE=0x600;UNDER_CE;WINCE;ARM;_ARM_;ARMV4I;UNICODE;_UNICODE"
+				RuntimeLibrary="0"
+				WarningLevel="3"
+			/>
+			<Tool
+				Name="VCLinkerTool"
+				AdditionalDependencies="coredll.lib"
+				OutputFile="$(OutDir)\ZCarlink.exe"
+				SubSystem="9"
+				OptimizeReferences="2"
+				EnableCOMDATFolding="2"
+				EntryPointSymbol="WinMainCRTStartup"
+			/>
+		</Configuration>
+	</Configurations>
+	<Files>
+		<Filter Name="Header Files" Filter="h;hpp">
+			<File RelativePath=".\include\ce_platform.h" />
+			<File RelativePath=".\include\ce_ws2_dyn.h" />
+			<File RelativePath=".\include\adb_usb.h" />
+			<File RelativePath=".\include\adb_rsa_key.h" />
+			<File RelativePath=".\include\mem_pool.h" />
+			<File RelativePath=".\include\config.h" />
+			<File RelativePath=".\include\transport.h" />
+			<File RelativePath=".\include\protocol.h" />
+			<File RelativePath=".\include\cebridge_proto.h" />
+			<File RelativePath=".\include\carlife_proto.h" />
+			<File RelativePath=".\include\iccoa_proto.h" />
+			<File RelativePath=".\include\media_render.h" />
+			<File RelativePath=".\include\audio_out.h" />
+			<File RelativePath=".\include\ui_main.h" />
+		</Filter>
+		<Filter Name="Source Files" Filter="c;cpp">
+			<File RelativePath=".\src\main.c" />
+			<File RelativePath=".\src\ce_ws2_dyn.c" />
+			<File RelativePath=".\src\adb_usb.c" />
+			<File RelativePath=".\src\mem_pool.c" />
+			<File RelativePath=".\src\config.c" />
+			<File RelativePath=".\src\transport_wifi.c" />
+			<File RelativePath=".\src\transport_usb.c" />
+			<File RelativePath=".\src\transport_bt.c" />
+			<File RelativePath=".\src\protocol_mgr.c" />
+			<File RelativePath=".\src\cebridge_proto.c" />
+			<File RelativePath=".\src\carlife_proto.c" />
+			<File RelativePath=".\src\iccoa_proto.c" />
+			<File RelativePath=".\src\media_render.c" />
+			<File RelativePath=".\src\audio_out.c" />
+			<File RelativePath=".\src\ui_main.c" />
+		</Filter>
+	</Files>
+</VisualStudioProject>

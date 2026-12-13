@@ -1,0 +1,15 @@
+LIBRARY adb_driver
+EXPORTS
+    USBInstallDriver
+    USBUnInstallDriver
+    USBDeviceAttach
+    ADB_Init
+    ADB_Deinit
+    ADB_Open
+    ADB_Close
+    ADB_Read
+    ADB_Write
+    ADB_Seek
+    ADB_IOControl
+    ADB_PowerUp
+    ADB_PowerDown
