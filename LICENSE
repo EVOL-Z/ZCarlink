@@ -1,21 +1,38 @@
-MIT License
+ZCarlink+ 非商业二次修改许可协议 (Non-Commercial Modification License)
 
 Copyright (c) 2026 EVOLZ
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、允许的使用（Permitted）
+本协议授予任何个人或非商业组织免费获取、阅读、使用本软件及相关文档（以下简称“本软件”）的许可，并允许在遵守以下全部条件的前提下进行二次修改（二改）、适配、学习及非商业分发：
+1. 必须保留原作者版权声明（Copyright (c) 2026 EVOLZ）及本协议全文；
+2. 任何二次修改、衍生作品或再分发版本必须显著注明来源于原项目及作者 EVOLZ，并清晰说明所作修改；
+3. 衍生作品必须继续采用与本协议相同或同样禁止售卖及商业用途的非商业许可条款发布。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、明确禁止（Prohibited）
+未经作者 EVOLZ 事先书面授权，严禁以下行为：
+1. 只允许二改，不允许售卖：严禁以任何形式直接或间接出售、出租、许可收费或倒卖本软件及其任何二次修改版本；
+2. 严禁将本软件或修改版本预装、打包进收费固件、收费车机硬件、U 盘/SD 卡商品或其他盈利性产品中对外销售；
+3. 严禁通过设置付费下载、强制打赏、会员门槛、授权激活码、收费代安装/有偿打包等方式变相牟利；
+4. 严禁将本软件用于任何商业用途。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+三、第三方组件与历史版本说明
+1. 本仓库中如包含第三方开源库或依赖组件，其版权与许可仍归各自原作者所有，并继续遵循其原有开源协议。
+2. 本协议自本变更提交之日起生效，仅适用于变更后发布及新获取的版本；变更前已依据原 MIT 协议合法获取的历史版本不受本变更溯及影响。
+
+四、免责声明（Disclaimer）
+本软件按“现状”（AS IS）提供，不作任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及不侵权担保。在任何情况下，作者或版权持有人均不对因使用或无法使用本软件（包括在车载环境下使用）而产生的任何直接、间接、附带或后果性损害承担责任。
+
+---
+
+English Summary (For convenience; the Chinese text above governs in case of discrepancy)
+
+ZCarlink+ Non-Commercial Modification License
+Copyright (c) 2026 EVOLZ
+
+1. PERMITTED: You may freely obtain, read, use, modify (fork/customize), and redistribute this Software and its derivative works solely for personal, educational, and non-commercial purposes, provided that you:
+   - Retain this copyright notice (Copyright (c) 2026 EVOLZ) and the full text of this license;
+   - Clearly credit EVOLZ as the original author and state the changes made;
+   - Distribute any derivative works under this same non-commercial, no-resale license.
+2. PROHIBITED: Modification is permitted, but selling is strictly prohibited. Without prior written permission from EVOLZ, you may NOT sell, rent, sublicense for a fee, bundle into paid hardware/firmware/SD cards/USB drives, gate behind paywalls or paid activation, or otherwise monetize or commercially exploit the Software or any modified version of it.
+3. THIRD-PARTY & PRIOR VERSIONS: Third-party components remain subject to their respective licenses. This license change applies prospectively from the commit date and does not retroactively revoke rights granted under the prior MIT License for previously distributed versions.
+4. DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
