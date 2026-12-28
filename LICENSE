@@ -19,7 +19,13 @@ Copyright (c) 2026 EVOLZ
 1. 本仓库中如包含第三方开源库或依赖组件，其版权与许可仍归各自原作者所有，并继续遵循其原有开源协议。
 2. 本协议自本变更提交之日起生效，仅适用于变更后发布及新获取的版本；变更前已依据原 MIT 协议合法获取的历史版本不受本变更溯及影响。
 
-四、免责声明（Disclaimer）
+四、违约与追责（Enforcement & Liability）
+任何违反本协议条款（尤其是擅自售卖、变相牟利、去除原作者署名 EVOLZ 或未按要求声明来源与修改内容）的行为，均构成对作者著作权及许可条款的违约/侵权：
+1. 许可自动终止：自违约/侵权行为发生之日起，侵权方依据本协议获得的全部使用、修改及分发许可立即自动终止；
+2. 停止侵害与配合下架：侵权方须立即停止使用、传播及售卖相关产品或内容，并删除/下架全部侵权副本及链接；
+3. 违者追责：作者 EVOLZ 保留依法追究侵权方全部法律责任的权利，包括但不限于向平台发起投诉与版权下架（DMCA/侵权通知）、公开声明侵权行为、以及通过诉讼或其他合法途径追偿因此产生的经济损失与维权合理费用（含律师费、公证费、取证费等）。
+
+五、免责声明（Disclaimer）
 本软件按“现状”（AS IS）提供，不作任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及不侵权担保。在任何情况下，作者或版权持有人均不对因使用或无法使用本软件（包括在车载环境下使用）而产生的任何直接、间接、附带或后果性损害承担责任。
 
 ---
@@ -35,4 +41,5 @@ Copyright (c) 2026 EVOLZ
    - Distribute any derivative works under this same non-commercial, no-resale license.
 2. PROHIBITED: Modification is permitted, but selling is strictly prohibited. Without prior written permission from EVOLZ, you may NOT sell, rent, sublicense for a fee, bundle into paid hardware/firmware/SD cards/USB drives, gate behind paywalls or paid activation, or otherwise monetize or commercially exploit the Software or any modified version of it.
 3. THIRD-PARTY & PRIOR VERSIONS: Third-party components remain subject to their respective licenses. This license change applies prospectively from the commit date and does not retroactively revoke rights granted under the prior MIT License for previously distributed versions.
-4. DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+4. ENFORCEMENT: Any violation of this license (including unauthorized resale, monetization, or removal of attribution to EVOLZ) immediately and automatically terminates all rights granted hereunder. EVOLZ reserves the right to pursue full legal accountability against violators, including takedown notices (DMCA/copyright complaints), demands to cease and desist, and claims for damages and reasonable enforcement costs (including legal and evidence-collection fees) to the fullest extent permitted by law.
+5. DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.

@@ -1,6 +1,6 @@
  ZCarlink+ — WinCE 6.0 独立驾驶舱 & 纯 USB/多协议车机互联系统
 
-**Author**: `EVOLZ` | **License**: [非商业二改 · 禁止售卖](LICENSE)  
+**Author**: `EVOLZ` | **License**: [非商业二改 · 禁止售卖 · 违者追责](LICENSE)  
 **Latest Versions**: WinCE 车机端 `v2.19.2` · 开源 USB ADB 驱动 `v1.0.2` · Android 手机端 `v2.20.0`
 
 专为 **Windows CE 6.0 (ARMv4I)** 老旧车机（64MB~128MB 内存，800×480 等分辨率）打造的新一代车机互联方案。支持 **免 Root 独立车机驾驶舱（手机与车机互不影响）**、**纯开源 WinCE USB ADB 驱动**、**Wi-Fi / USB / 蓝牙** 多通道连接，兼容 **Android 10~17（纯 64 位 `arm64-v8a` 旗舰机型）**。
@@ -33,7 +33,7 @@
 
 ```text
 .
-├── LICENSE                              # 非商业二改许可协议 · 禁止售卖 (Copyright EVOLZ)
+├── LICENSE                              # 非商业二改许可协议 · 禁止售卖 · 违者追责 (Copyright EVOLZ)
 ├── README.md                            # 项目总览与编译指南
 ├── 使用教程.md / 使用教程.txt            # 车机端与手机端详细使用教程
 ├── config/
